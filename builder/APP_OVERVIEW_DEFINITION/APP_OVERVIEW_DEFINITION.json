@@ -1,7 +1,17 @@
 {
     "form:test_form": {
+        "data": [{
+            "path": "elements[0].elements[0].elements[0].properties.value",
+            "isError": false,
+            "label": "",
+            "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+            "content": "Titel"
+        }],
+        "lastModifiedDate": "Oct 4, 2026, 1:42:12\u202fPM"
+    },
+    "datalist:testList": {
         "data": [],
-        "lastModifiedDate": "Oct 1, 2026, 10:25:48\u202fAM"
+        "lastModifiedDate": "Oct 4, 2026, 1:42:12\u202fPM"
     },
     "userview:test_UI": {
         "data": [
@@ -34,6 +44,76 @@
                 "content": "<p><span style=\"font-size: 14pt;\">Welcome back, #currentUser.firstName#.<\/span><\/p>"
             },
             {
+                "path": "categories[1].menus[0].properties.content",
+                "isError": false,
+                "label": "#currentUser.domain#",
+                "tool": "org.joget.apps.app.lib.HashVariableOverviewTool",
+                "content": "<h1><i class=\"fas fa-globe\"><\/i> Domeinoverzicht<\/h1>\n<p>Bekijk de registratie en volledigheid van diensten, applicaties en websites binnen jouw domein.<\/p>\n<div style=\"margin-bottom: 24px;\"><strong>Domein:<\/strong> <span style=\"color: #003a70;\">#currentUser.domain#<\/span> <span style=\"font-size: 12px; color: #6b7280;\">(voorbeeld selectielijst als meerdere domeinen toegestaan)<\/span><\/div>\n<!-- Hier komen de secties en tegels -->"
+            },
+            {
+                "path": "categories[1].menus[0].properties.content",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "<h1><i class=\"fas fa-globe\"><\/i> Domeinoverzicht<\/h1>\n<p>Bekijk de registratie en volledigheid van diensten, applicaties en websites binnen jouw domein.<\/p>\n<div style=\"margin-bottom: 24px;\"><strong>Domein:<\/strong> <span style=\"color: #003a70;\">#currentUser.domain#<\/span> <span style=\"font-size: 12px; color: #6b7280;\">(voorbeeld selectielijst als meerdere domeinen toegestaan)<\/span><\/div>\n<!-- Hier komen de secties en tegels -->"
+            },
+            {
+                "path": "categories[1].menus[0].referencePage.elements[0].properties.content",
+                "isError": false,
+                "label": "#currentUser.domain#",
+                "tool": "org.joget.apps.app.lib.HashVariableOverviewTool",
+                "content": "<h1><i class=\"fas fa-globe\"><\/i> Domeinoverzicht<\/h1>\n<p>Bekijk de registratie en volledigheid van diensten, applicaties en websites binnen jouw domein.<\/p>\n<div style=\"margin-bottom: 24px;\"><strong>Domein:<\/strong> <span style=\"color: #003a70;\">#currentUser.domain#<\/span> <span style=\"font-size: 12px; color: #6b7280;\">(voorbeeld selectielijst als meerdere domeinen toegestaan)<\/span><\/div>\n<!-- Hier komen de secties en tegels -->"
+            },
+            {
+                "path": "categories[1].menus[0].referencePage.elements[1].elements[0].elements[1].properties.textContent",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "Diensten"
+            },
+            {
+                "path": "categories[1].menus[0].referencePage.elements[2].elements[0].elements[3].properties.textContent",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "Applicaties"
+            },
+            {
+                "path": "categories[1].menus[0].referencePage.elements[3].elements[0].elements[2].properties.textContent",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "Websites"
+            },
+            {
+                "path": "categories[2].menus[0].properties.content",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "<h1><i class=\"fas fa-tasks\"><\/i> Mijn acties<\/h1>\n<p>Bekijk welke gegevens binnen jouw verantwoordelijkheid aandacht nodig hebben.<\/p>\n<!-- Dynamische secties afhankelijk van verantwoordelijkheden; tegels volgen -->"
+            },
+            {
+                "path": "categories[2].menus[0].referencePage.elements[1].elements[0].elements[0].properties.textContent",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "Diensten"
+            },
+            {
+                "path": "categories[2].menus[0].referencePage.elements[2].elements[0].elements[2].properties.textContent",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "Applicaties"
+            },
+            {
+                "path": "categories[2].menus[0].referencePage.elements[3].elements[0].elements[1].properties.textContent",
+                "isError": false,
+                "label": "",
+                "tool": "org.joget.apps.app.lib.WebCodingOverviewTool",
+                "content": "Websites"
+            },
+            {
                 "path": "properties.welcomeMessage",
                 "isError": false,
                 "label": "#date.EEE, d MMM yyyy#",
@@ -41,6 +121,6 @@
                 "content": "#date.EEE, d MMM yyyy#"
             }
         ],
-        "lastModifiedDate": "Oct 1, 2026, 10:27:27\u202fAM"
+        "lastModifiedDate": "Nov 22, 2026, 1:07:28\u202fPM"
     }
 }
